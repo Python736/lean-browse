@@ -1,0 +1,5 @@
+{
+  "name": "lean-browse",
+  "owner": { "name": "Python736" },
+  "plugins": [{ "name": "lean-browse", "source": "./" }]
+}
